@@ -34,4 +34,23 @@ Checking connectivity... done.
 
 接著我們就可以 `cd StockCrawler/` 進去一探究竟了！
 
+# Sync
+
+如果 github 上的源碼更新了，我要怎麼讓我電腦上的 repo 也跟著同步呢？
+你會需要把 SugarTrade 的 repo 設成 upstream，以便跟你自己的 remote 區別
+
+``` shell
+git remote add upstream git@github.com:SugarTrade/StockCrawler.git
+```
+
+接著要用到 `pull` 這個指令，顧名思義就是把遠端上的東西拉下來
+
+``` shell
+git pull upstream master
+```
+
+此時如果跟你的 repo 沒有衝突， git 應該就會自動幫你合併了。
+
+**註**：正確的做法應該是要用 ``fetch``，如果你會 ``merge``的話，請改用 `fetch`。
+
 **未完待續**
