@@ -2,7 +2,7 @@ Welcome to the StockCrawler wiki!
 
 # How to start
 
-## 安裝 gith
+## 安裝 git
 Google `git` 就可以找到 Windows / Mac / Linux 對應版本的客戶端軟體。安裝的時候都選預設值即可。
 
 ## clone 專案
